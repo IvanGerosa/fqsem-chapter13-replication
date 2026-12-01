@@ -1,0 +1,90 @@
+{
+  "summaries": [
+    {
+      "regime": "Fixed response",
+      "schedule": "Quarterly",
+      "mean": 118.21630329542873,
+      "p05": 87.51353021107879,
+      "median": 119.76874129216571,
+      "p95": 145.71687209591246,
+      "mean_backlog": 1.8308586638718298,
+      "mean_peak": 21.61607114308384
+    },
+    {
+      "regime": "Fixed response",
+      "schedule": "Monthly equal",
+      "mean": 117.86299873547405,
+      "p05": 87.51353021107879,
+      "median": 119.48148408858917,
+      "p95": 144.9651812119993,
+      "mean_backlog": 2.184163223826525,
+      "mean_peak": 3.4891009681390948
+    },
+    {
+      "regime": "Fixed response",
+      "schedule": "Monthly declining",
+      "mean": 118.64220617905924,
+      "p05": 87.51353021107877,
+      "median": 120.00945840915652,
+      "p95": 146.98175081162617,
+      "mean_backlog": 1.4049557802413122,
+      "mean_peak": 19.871600846719666
+    },
+    {
+      "regime": "Changed response",
+      "schedule": "Quarterly",
+      "mean": 72.04701791704113,
+      "p05": 39.51353021107881,
+      "median": 72.04909212411422,
+      "p95": 104.36052892176026,
+      "mean_backlog": 0.00014404225943705776,
+      "mean_peak": 8.466861467832583
+    },
+    {
+      "regime": "Changed response",
+      "schedule": "Monthly equal",
+      "mean": 72.04315565363063,
+      "p05": 39.513530211078795,
+      "median": 72.04909212411422,
+      "p95": 104.3394974101569,
+      "mean_backlog": 0.0040063056699314505,
+      "mean_peak": 0.032066734003346614
+    },
+    {
+      "regime": "Changed response",
+      "schedule": "Monthly declining",
+      "mean": 72.04716195930057,
+      "p05": 39.5135302110788,
+      "median": 72.04909212411422,
+      "p95": 104.36052892176026,
+      "mean_backlog": 0.0,
+      "mean_peak": 2.583532269130354
+    }
+  ],
+  "paired": [
+    {
+      "regime": "Fixed response",
+      "contrast": "Monthly equal minus Quarterly",
+      "mean": -0.3533045599546954,
+      "mcse": 0.0077269851653666
+    },
+    {
+      "regime": "Fixed response",
+      "contrast": "Monthly declining minus Quarterly",
+      "mean": 0.42590288363051787,
+      "mcse": 0.01253676934146079
+    },
+    {
+      "regime": "Changed response",
+      "contrast": "Monthly equal minus Quarterly",
+      "mean": -0.003862263410494402,
+      "mcse": 0.00045965228241866556
+    },
+    {
+      "regime": "Changed response",
+      "contrast": "Monthly declining minus Quarterly",
+      "mean": 0.00014404225943728406,
+      "mcse": 8.686664544041039e-05
+    }
+  ]
+}

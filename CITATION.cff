@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use these materials, cite the White Paper via its version-specific Zenodo DOI."
+title: "FQSEM Chapter 13 Synthetic Replication"
+type: software
+authors:
+  - family-names: Gerosa
+    given-names: Ivan
+    orcid: "https://orcid.org/0009-0000-7064-8935"
+preferred-citation:
+  type: report
+  title: "FQSEM: Functional Monetary Coordination and Multidimensional Welfare"
+  authors:
+    - family-names: Gerosa
+      given-names: Ivan
+      orcid: "https://orcid.org/0009-0000-7064-8935"
+  version: "v5.0"
+  year: 2026
+  institution:
+    name: Zenodo
+  doi: "10.5281/zenodo.24712958"
+  url: "https://zenodo.org/records/24712958"
